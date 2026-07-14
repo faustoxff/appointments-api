@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm i *)",
+      "Bash(which node *)",
+      "Read(//home/fausto/.nvm/versions/node/**)"
+    ]
+  }
+}
